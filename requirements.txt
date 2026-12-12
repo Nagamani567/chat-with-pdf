@@ -1,0 +1,5 @@
+streamlit>=1.36
+openai>=1.30
+pypdf>=4.0
+scikit-learn>=1.4
+python-dotenv>=1.0
