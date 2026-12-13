@@ -2,7 +2,6 @@
 
 A beginner-friendly LLM app: upload a PDF, ask questions in plain English, and get answers **with page citations**. Built with Python and Streamlit using **RAG** (Retrieval-Augmented Generation).
 
-![tests](https://github.com/YOUR-USERNAME/chat-with-pdf/actions/workflows/ci.yml/badge.svg)
 
 
 
