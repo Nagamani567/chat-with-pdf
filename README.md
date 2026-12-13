@@ -4,7 +4,7 @@ A beginner-friendly LLM app: upload a PDF, ask questions in plain English, and g
 
 ![tests](https://github.com/YOUR-USERNAME/chat-with-pdf/actions/workflows/ci.yml/badge.svg)
 
-**Live demo:** _add your Streamlit link here after deploying_
+
 
 ## Features
 
